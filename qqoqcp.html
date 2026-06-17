@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mémo QQOQCP — Remontée de non-conformité</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+    background: #FAFAFA;
+    color: #1B2A4A;
+    padding: 28px 20px;
+    max-width: 760px;
+    margin: 0 auto;
+  }
+  .header {
+    border-bottom: 3px solid #2563EB;
+    padding-bottom: 14px;
+    margin-bottom: 20px;
+  }
+  .tag {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #2563EB;
+  }
+  h1 {
+    font-size: 26px;
+    font-weight: 700;
+    color: #1B2A4A;
+    margin-top: 4px;
+  }
+  .subtitle {
+    font-size: 13px;
+    color: #64748B;
+    margin-top: 4px;
+  }
+  .intro {
+    background: #EFF6FF;
+    border-left: 3px solid #2563EB;
+    border-radius: 6px;
+    padding: 12px 16px;
+    font-size: 13px;
+    color: #334155;
+    margin-bottom: 20px;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 16px;
+  }
+  .card {
+    background: #fff;
+    border: 1px solid #E2E8F0;
+    border-radius: 10px;
+    padding: 14px 16px;
+  }
+  .card-head {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 6px;
+  }
+  .letter {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: #1B2A4A;
+    color: #fff;
+    font-size: 13px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+  .card-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: #1B2A4A;
+  }
+  .card-q {
+    font-size: 12px;
+    color: #2563EB;
+    font-style: italic;
+    margin-bottom: 6px;
+  }
+  .card-detail {
+    font-size: 12px;
+    color: #475569;
+    line-height: 1.45;
+  }
+  .footer-note {
+    background: #1B2A4A;
+    color: #fff;
+    border-radius: 10px;
+    padding: 14px 18px;
+    font-size: 12.5px;
+    line-height: 1.5;
+    margin-top: 6px;
+  }
+  .footer-note b { color: #93C5FD; }
+  .bottom-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 16px;
+    font-size: 10.5px;
+    color: #94A3B8;
+  }
+</style>
+</head>
+<body>
+
+  <div class="header">
+    <div class="tag">Mémo terrain · Qualité</div>
+    <h1>QQOQCP — Remontée de non-conformité</h1>
+    <div class="subtitle">À utiliser dès qu'un écart, un défaut ou un incident est constaté sur le terrain</div>
+  </div>
+
+  <div class="intro">
+    <b>Pourquoi cette méthode ?</b> Une non-conformité bien documentée dès le terrain se traite plus vite et plus juste. Les 6 questions ci-dessous garantissent que toute l'information utile est recueillie en une seule fois — pas besoin de revenir vers vous plus tard.
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <div class="card-head"><div class="letter">Q</div><div class="card-title">Qui ?</div></div>
+      <div class="card-q">Qui est concerné ou impliqué ?</div>
+      <div class="card-detail">Client, fournisseur, collaborateur, équipe. Qui a constaté l'écart, qui est responsable du poste/process concerné.</div>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><div class="letter">Q</div><div class="card-title">Quoi ?</div></div>
+      <div class="card-q">Que s'est-il passé exactement ?</div>
+      <div class="card-detail">Description factuelle de l'écart constaté. Quel produit, document ou opération est concerné.</div>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><div class="letter">O</div><div class="card-title">Où ?</div></div>
+      <div class="card-q">À quel endroit le problème survient-il ?</div>
+      <div class="card-detail">Site, agence, région, poste de travail, étape du processus. Localisation précise pour faciliter le diagnostic.</div>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><div class="letter">Q</div><div class="card-title">Quand ?</div></div>
+      <div class="card-q">À quel moment l'écart a-t-il eu lieu ?</div>
+      <div class="card-detail">Date et heure de constat. Est-ce ponctuel, récurrent, ou lié à un moment précis (pic d'activité, changement d'équipe...).</div>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><div class="letter">C</div><div class="card-title">Comment ?</div></div>
+      <div class="card-q">Comment l'écart s'est-il produit ?</div>
+      <div class="card-detail">Déroulé des faits, méthode ou outil utilisé. Y a-t-il eu un contournement de procédure ou un aléa externe.</div>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><div class="letter">P</div><div class="card-title">Pourquoi ?</div></div>
+      <div class="card-q">Pourquoi cela constitue-t-il un problème ?</div>
+      <div class="card-detail">Impact pour le client, l'entreprise ou la sécurité. Cette question oriente déjà vers la cause racine.</div>
+    </div>
+  </div>
+
+  <div class="footer-note">
+    <b>Règle d'or :</b> remplissez les 6 questions <b>avant</b> de transmettre la remontée. Une fiche complète dès le départ évite les allers-retours et accélère le traitement par l'équipe qualité.
+  </div>
+
+  <div class="bottom-bar">
+    <span>FATEC GROUP — BU Fleet Technique</span>
+    <span>Mémo qualité · à conserver sur poste</span>
+  </div>
+
+</body>
+</html>
